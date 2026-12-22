@@ -145,7 +145,7 @@ test('TEST-02: Проверка цены и остатка рюкзака', asyn
   console.log('Остаток в карточке:', cardStock);
 
   // Сопоставление цены и остатка
-  expect(cardPrice).toBe(catalogPrice + 1);
+  expect(cardPrice).toBe(catalogPrice);
   expect(cardStock).toBe(catalogStock);
 
 });
